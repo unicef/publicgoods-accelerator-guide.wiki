@@ -24,6 +24,8 @@ You can also have the startup take this [eligibility questionnaire](https://digi
 We will go in depth about the technicalities of open source in this guide. On a high level, here’s what you need to know.
 
 **Open source is a way to license software, hardware, and content in a way that allows them to be continuously improved, modified and redistributed by any purpose commercially.**  Some companies see open source as marketing, as a community, free organic marketing - adoption mechanism.
+* _**Resource:**_ [Open Source 101, why is it important?](https://docs.google.com/presentation/d/11TsgvcEFkr1V_mkekauvOdpMImYnZWMJsqN0X5-IC5I/edit)
+* _**Resource:**_ [Agora Open Source Business Model Course](https://agora.unicef.org/course/info.php?id=18096) -  Free online course to take a deep dive into Open Source models and understanding the ecosystem further. If you are eager to push forward before our first mentorship call, this is a good place to start!
 
 ### **Open source is also…**
 
