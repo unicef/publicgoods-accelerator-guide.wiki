@@ -9,7 +9,7 @@ Welcome to the publicgoods-accelerator-guide wiki!
 * Best Practices shared from accelerators/mentors/startups
 
 ## How to use this Guide
-This guide is meant to be a directive, with a collection of many relevant cases, templates and resources to help accelerate setting up a pipeline of locally developed DPGs that are addressing national priorities and are regionally scalable. It seeks to cover all the crucial steps from scoping the initiative with public and private partners to graduating DPGs providing tools and templates along the way that can be tailored as needed.
+This guide is meant to be directive, with a collection of many relevant cases, templates and resources to help accelerate setting up a pipeline of locally developed DPGs that are addressing national priorities and are regionally scalable. It seeks to cover all the crucial steps from scoping the initiative with public and private partners to graduating DPGs providing tools and templates along the way that can be tailored as needed.
 
 ### Primarily this guide will cover:
 1. Introduction to DPGs
