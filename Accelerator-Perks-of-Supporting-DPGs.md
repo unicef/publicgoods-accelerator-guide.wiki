@@ -6,3 +6,20 @@ In short, for a startup to create a Digital Public Good opens avenues for primar
 5.  _**Deployment opportunities:**_ UNICEF and other Alliance partners are working directly with national governments, UN agencies, and others who are looking for open source solutions to deploy in their countries. As part of the platform, the Alliance can include your startup solutions in these explorations.
 6. _**Follow on funding and support for the startup:**_ The Alliance is developing partnerships with organisations and investors who can provide your solution with the next level of financing and technical assistance.
 7. _**Mentorship by Tech Companies:**_ With our network of corporate partners as well, there is potential for collaboration and technical mentorship for the startups.
+
+
+## What happens after the startup gets endorsed as a Digital Public Good by DPGA?
+DPGA is constantly adding additional offerings to support vetted digital public goods, here is a quick summary of the current and upcoming benefits to recognized digital public goods.
+
+_**Current:**_
+•	Assessed projects will be informed by the DPGA
+•	Displayed on the DPGA website 
+•	Announced through the DPGA’s blog and mailing lists
+•	The project’s designation will be reflected on connected platforms such as DIAL’s digital public goods catalog where it can easily be discovered by implementers, partners and funders. 
+•	Projects are empowered to describe themselves as approved DPGs by the DPGA 
+•	Projects are encouraged to work with the DPGA to identify other ways for the DPGA to support and amplify the project, brand and mission. 
+•	
+_**Upcoming: **_
+•	We are working with additional partners to establish visual icons and indicators to increase the discoverability and prominence of vetted digital public goods. 
+•	DPGs will be eligible to be included in additional assessments by communities of experts seeking to make recommendations specifically to government procurers and funding bodies.
+•	Additional offerings for recognized DPGs including mentorship, consultation, and funding. 
