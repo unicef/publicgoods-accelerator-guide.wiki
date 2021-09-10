@@ -25,9 +25,10 @@ We will go in depth about the technicalities of open source in this guide. On a 
 
 **Open source is a way to license software, hardware, and content in a way that allows them to be continuously improved, modified and redistributed by any purpose commercially.**  Some companies see open source as marketing, as a community, free organic marketing - adoption mechanism.
 
-**Open source is also… **
-Method | Movement | Culture
--------|----------|--------
+### **Open source is also… **
+
+**Method **| **Movement** |** Culture**
+-----------|--------------|-------------
 - To develop and distribute software and a set of best practices to make software and build teams that make software | - Movement based on ideals and philosophy beyond only code | - Collection of people, values, and ideas that take the form of software projects and communities 
 
 ### What are the challenges that startups typically face?
