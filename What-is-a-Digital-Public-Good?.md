@@ -12,7 +12,7 @@ This registry houses proposed digital public goods that have either been nominat
 Therefore, the registry is an important starting point to see if there is already an existing DPG (or startup) that is similar in nature already, to either reuse for the particular problem the startup is trying to solve for.
 
 On the Digital Public Goods Registry, you can use the data explorer to filter by: 
-1. **Status: **to see nominated projects vs. DPGs;
+1. **Status:** to see nominated projects vs. DPGs;
 1. **Type:** Software, Content, Data, Standard; or 
 1. **Sustainable Development Goal**. 
 
