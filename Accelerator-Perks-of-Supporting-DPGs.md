@@ -19,7 +19,7 @@ _**Current:**_
 * Projects are empowered to describe themselves as approved DPGs by the DPGA 
 * Projects are encouraged to work with the DPGA to identify other ways for the DPGA to support and amplify the project, brand and mission. 
 
-_**Upcoming: **_
+_**Upcoming:**_
 * We are working with additional partners to establish visual icons and indicators to increase the discoverability and prominence of vetted digital public goods. 
 * DPGs will be eligible to be included in additional assessments by communities of experts seeking to make recommendations specifically to government procurers and funding bodies.
 * Additional offerings for recognized DPGs including mentorship, consultation, and funding. 
