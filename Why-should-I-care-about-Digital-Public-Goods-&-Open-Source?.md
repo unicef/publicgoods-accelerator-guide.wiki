@@ -82,6 +82,8 @@ _**How do you continue to make OS projects sustainable:**_
     - How could I convince an investor that my company, which would be giving software away for free, has any value worth investing in?
         - Convince people that it's not as risky as people think, it's the expertise and the know how is more important than the open source code.  
         - It's the collaboration in the work in development 
-        - Great feedback you wouldn't know if it wasn't open source 
-
-Some companies have similarities with the product and integrate technology 
+        - Great feedback you wouldn't know if it wasn't open source
+4. **Increased Complexity:** with many contributors than just one person/team can build, it may be difficult for 1 person to understand all the pieces of it.
+    - Intimidating because of the complexity may make group collaboration more difficult
+    - Need to invest a lot of time and effort to learn the technology first, and learning how to code, use, and then contribute to it.
+    - Not everybody has the same understanding of technology.
