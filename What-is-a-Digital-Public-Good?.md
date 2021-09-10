@@ -13,6 +13,5 @@ Therefore, the registry is an important starting point to see if there is alread
 
 On the Digital Public Goods Registry, you can use the data explorer to filter by: 
 1. **Status:** to see nominated projects vs. DPGs;
-1. **Type:** Software, Content, Data, Standard; or 
-1. **Sustainable Development Goal**. 
-
+2. **Type:** Software, Content, Data, Standard; or 
+3.  **Sustainable Development Goal**. 
