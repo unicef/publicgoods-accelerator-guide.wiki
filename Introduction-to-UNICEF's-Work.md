@@ -31,7 +31,7 @@ The Objective is to identify and pilot promising frontier technologies to develo
 _**Results to date**_
 The Portfolio currently includes 72 investments, including 33 to startup companies in countries where UNICEF is active. The Fund aims to grow its portfolio by 30 investments every year. In 2018, the Fund selected cohorts of companies working on data science and artificial intelligence, [blockchain](https://www.unicef.org/press-releases/unicefs-innovation-fund-announces-first-cohort-blockchain-investments-emerging) and XR. These cohorts are working on similar underlying technology stacks and are collaborating across individual products to build platforms that can more easily be brought to scale. The Venture Fund collaborates with other investors, donors and partners to co-invest and facilitate pathways to growth and scale.
 
-##**Digital Public Goods Alliance**
+## **Digital Public Goods Alliance**
 The Digital Public Goods Alliance is a multi-stakeholder initiative with a mission to accelerate the attainment of the sustainable development goals in low- and middle-income countries by facilitating the discovery, development, use of, and investment in digital public goods.  UNICEF is a proud co-lead of the UN Secretary General’s The Age of Digital Interdependence recommendations around universal connectivity (1A) and digital public goods (1B). 
 
 **Governing Body**
