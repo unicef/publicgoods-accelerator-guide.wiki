@@ -38,5 +38,34 @@ _What's in it for them?  How can I bring value to this stakeholder and conversat
 
 **Example - [UNICEF and WHO Launch COVID Digital Health Centre of Excellence (DICE)](https://digitalpublicgoods.net/blog/unicef-and-who-launch-covid-digital-health-centre-of-excellence-dice-to-support-global-goods-for-covid-19-response-and-recovery/) to Support Global Goods for COVID-19 Response and Recovery**
 
+## Engaging with Private Sector
+### Corporations or SMEs
+These are private sector companies that can be sector agnostic, but have a corporate social responsibility or social innovation arm.
 
+_Why should I care?_
+* Opportunity for startups that you support to be implemented on a government level, whether it's municipal, provincial or national.  
+* Understand what the government priorities are that potential DPGs can be implemented into the digital public infrastructure.
 
+_What's in it for them?  How can I bring value to this stakeholder and conversation?_
+* Presenting the current case study and evident public solutions deployed in other countries & success 
+* Presenting a minimum basket of DPGs – that would be related to sharing this with other ministries
+* Potential promotion for a callout on digital public solutions in collaboration with your accelerator to identify solutions that can be implemented
+* Potential for local startups to be highlighted as Digital Public Good, media surrounded around innovation & startups
+* Connecting to other ministries globally through UNICEF & DPGA network
+
+**Insert example of ING & UNICEF & IdeaSpace,  Fintech cohort with UNICEF**
+
+## Engaging with Local Community
+### OS Developers & IT Community
+### Other accelerators or incubators
+
+## Engaging with Investors
+### Private Investors
+### Public Funding
+
+## Engaging with UN Agencies
+
+## Engaging with DPGA
+### Funding opportunities: mapping out DPG related activities and funding
+### DPG Alliance members to reflect their resources in the roadmap – what opportunities do you have for startups?
+### Links & Databases of local opportunities
