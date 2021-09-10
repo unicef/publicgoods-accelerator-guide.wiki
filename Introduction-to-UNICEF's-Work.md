@@ -34,6 +34,6 @@ The Portfolio currently includes 72 investments, including 33 to startup compani
 ## **Digital Public Goods Alliance**
 The Digital Public Goods Alliance is a multi-stakeholder initiative with a mission to accelerate the attainment of the sustainable development goals in low- and middle-income countries by facilitating the discovery, development, use of, and investment in digital public goods.  UNICEF is a proud co-lead of the UN Secretary General’s The Age of Digital Interdependence recommendations around universal connectivity (1A) and digital public goods (1B). 
 
-**Governing Body**
+### **Governing Body**
 The DPGA is governed by an Interim Strategy Group consisting of: The Government of Sierra Leone; The Government of Norway; iSPIRT; and UNICEF. Day to day functions are steered by the Secretariat of the Digital Public Goods Alliance, which is co-hosted by UNICEF and Norad.
 
