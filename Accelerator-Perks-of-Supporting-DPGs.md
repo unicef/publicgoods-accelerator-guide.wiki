@@ -12,14 +12,14 @@ In short, for a startup to create a Digital Public Good opens avenues for primar
 DPGA is constantly adding additional offerings to support vetted digital public goods, here is a quick summary of the current and upcoming benefits to recognized digital public goods.
 
 _**Current:**_
-•	Assessed projects will be informed by the DPGA
-•	Displayed on the DPGA website 
-•	Announced through the DPGA’s blog and mailing lists
-•	The project’s designation will be reflected on connected platforms such as DIAL’s digital public goods catalog where it can easily be discovered by implementers, partners and funders. 
-•	Projects are empowered to describe themselves as approved DPGs by the DPGA 
-•	Projects are encouraged to work with the DPGA to identify other ways for the DPGA to support and amplify the project, brand and mission. 
-•	
+* Assessed projects will be informed by the DPGA
+* Displayed on the DPGA website 
+* Announced through the DPGA’s blog and mailing lists
+* The project’s designation will be reflected on connected platforms such as DIAL’s digital public goods catalog where it can easily be discovered by implementers, partners and funders. 
+* Projects are empowered to describe themselves as approved DPGs by the DPGA 
+* Projects are encouraged to work with the DPGA to identify other ways for the DPGA to support and amplify the project, brand and mission. 
+
 _**Upcoming: **_
-•	We are working with additional partners to establish visual icons and indicators to increase the discoverability and prominence of vetted digital public goods. 
-•	DPGs will be eligible to be included in additional assessments by communities of experts seeking to make recommendations specifically to government procurers and funding bodies.
-•	Additional offerings for recognized DPGs including mentorship, consultation, and funding. 
+* We are working with additional partners to establish visual icons and indicators to increase the discoverability and prominence of vetted digital public goods. 
+* DPGs will be eligible to be included in additional assessments by communities of experts seeking to make recommendations specifically to government procurers and funding bodies.
+* Additional offerings for recognized DPGs including mentorship, consultation, and funding. 
