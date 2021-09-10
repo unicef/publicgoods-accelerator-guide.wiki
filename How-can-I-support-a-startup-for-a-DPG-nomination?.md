@@ -10,10 +10,10 @@ Projects can be added as nominees to the DPG Registry at any time via an open pr
 Please check the [submission guide](https://digitalpublicgoods.net/submission-guide) in advance to know what information will be requested. If you do not have all of the information about a project you may still submit it. Please provide as much information as possible. Projects with more complete information will move more quickly through the vetting process.
 
 ## How long does it take to prepare the application and necessary documents for the DPG Nomination?
-<Inputs from Nathan>
+Need to insert inputs from Nathan>
 
 ## What supporting documents or evidence can be used for each indicator?
-<Inputs from Nathan>
+Need to insert inputs from Nathan>
 
 ## Examples of DPG Nominations Application
 1. [DHIS-2](https://digitalpublicgoods.net/registry/dhis2.html) - DHIS2 is a free, open-source, fully customizable platform for collecting, analyzing, visualizing, and sharing aggregate and individual-data for district-level, national, regional, and international system and program management in health, education, and other domains.
