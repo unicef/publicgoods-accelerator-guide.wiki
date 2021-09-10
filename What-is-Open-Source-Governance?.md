@@ -40,9 +40,9 @@ This section includes various resources and readings for you to continue your se
 
 ### Open Source Governance Journalism
 Articles and blog posts about Open Source Governance
-* 3 models for open source governance: How to balance makers and takers to scale and sustain open source projects, companies, and ecosystems (part 4). [infoworld.com](infoworld.com)
-* What is open source project governance?: Clearly defining roles and responsibilities is essential to effective open source community management. Here are some ways to help you organize. [opensource.com](opensource.com)
-* Understanding open source governance models: Open source projects usually operate according to rules, customs, and processes that determine which contributors have the authority to perform certain tasks. Understanding those rules can increase your chances of contributing successfully and positively to a project. This article provides six examples of common frameworks used for Open Source governance. [redhat.com](redhat.com)
+* **3 models for open source governance:** How to balance makers and takers to scale and sustain open source projects, companies, and ecosystems (part 4). [infoworld.com](infoworld.com)
+* **What is open source project governance?:** Clearly defining roles and responsibilities is essential to effective open source community management. Here are some ways to help you organize. [opensource.com](opensource.com)
+* **Understanding open source governance models:** Open source projects usually operate according to rules, customs, and processes that determine which contributors have the authority to perform certain tasks. Understanding those rules can increase your chances of contributing successfully and positively to a project. This article provides six examples of common frameworks used for Open Source governance. [redhat.com](redhat.com)
 
 
 
