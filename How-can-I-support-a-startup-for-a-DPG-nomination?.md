@@ -14,6 +14,8 @@ Need to insert inputs from Nathan>
 
 ## What supporting documents or evidence can be used for each indicator?
 Need to insert inputs from Nathan>
+https://digitalpublicgoods.net/eligibility/
+
 
 ## Examples of DPG Nominations Application
 1. [DHIS-2](https://digitalpublicgoods.net/registry/dhis2.html) - DHIS2 is a free, open-source, fully customizable platform for collecting, analyzing, visualizing, and sharing aggregate and individual-data for district-level, national, regional, and international system and program management in health, education, and other domains.
