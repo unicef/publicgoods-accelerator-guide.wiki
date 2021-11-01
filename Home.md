@@ -1,13 +1,5 @@
 Welcome to the publicgoods-accelerator-guide wiki!
 
-## Purpose of the Guide
-1. **Advocacy Tool** to be used by Country Offices, Office of Innovation, Digital Public Goods Alliance in their respective networks & startup ecosystem when speaking with how Open Source Business Model startups can be supported and nominated to becoming a DPG.
-2. **Technical Tool:**
-* Directive on how accelerators can support OSBM to nominate to a DPG status
-* Supported by technical resources needed 
-* Existing tools & resources (from our venture fund, used in the curriculum)
-* Best Practices shared from accelerators/mentors/startups
-
 ## How to use this Guide
 This guide is meant to be directive, with a collection of many relevant cases, templates and resources to help accelerate setting up a pipeline of locally developed DPGs that are addressing national priorities and are regionally scalable. It seeks to cover all the crucial steps from scoping the initiative with public and private partners to graduating DPGs providing tools and templates along the way that can be tailored as needed.
 
