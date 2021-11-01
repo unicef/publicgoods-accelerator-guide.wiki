@@ -18,6 +18,7 @@ Open source projects often rely on many different people to contribute to the pr
 
 > _A: There is usually an approvals process where a collaborator can submit a contribution and other project leaders can decide which contributions are added to the final product.  Learn more about governance models in the next section of the guide._
 
+Resource: Interested in trying out open source for yourself, you can try making your own GitHub repository by following the steps on [this page](https://docs.github.com/en/get-started/quickstart/create-a-repo). 
 
 ## Open Source Forums
 Before deciding to go open source, startups should try joining an open source community and talking to members to see if they enjoy working in this space. Most open source communities are very welcoming to newcomers!  Most open source projects will also have forums for discussion on any topics relating to the project.  
