@@ -256,4 +256,197 @@ Previously, the team had a bi-annual check-in on the teams metrics after the pro
 
 _**Follow on support Learnings**_ : It's important to connect with the local UNICEF CO and understand their programmatic needs in order to connect the portfolio companies and see there is progress on  
 
-  
+# ING Fintech Cohort (Standalone Programme)
+
+**How did this program start?** 
+
+ING & UNICEF have a joint global partnership.  For this specific programme, ING and UNICEF have found an opportunity to identify market-based fintech solutions that can close service gaps, reduce financial barriers to skills trainings, and help youngsters rise out of poverty.  It took about 1 year of a conversation between ING & UNICEF before the programme was ready to launch. 
+
+_**Resources:**_
+* [Onboarding Deck](https://docs.google.com/presentation/d/1J-Iwm9fzRWzhXfWKfikso4aMfRPyI6YYcKGoy0tQ4tg/edit#slide=id.g96807f0856_0_0)  
+
+* [Kick off deck](https://docs.google.com/presentation/d/1klGNV8jlDhKsg_l363uS5uTfpAbBHT9O/edit?rtpof=true&sd=true) 
+
+* [Impact Metrics](https://docs.google.com/spreadsheets/d/1_m5od3Ve9gsqH4XnF3WekkQTkZirHHhH/edit#gid=605667059)  
+
+* [Timeline](https://docs.google.com/spreadsheets/d/1Vs2ZLEBisglERpfybiuw-fM85UKbxvddO7YHzssHRqE/edit) 
+ 
+## Main Objectives of the Pilot Program – ING Fintech Cohort 
+
+1. Social Impact: Make a profound impact on (local) communities via startups and entrepreneurs that the investment program supports 
+
+2. Partnership Value:  Demonstrate that working together delivers compelling additional value to both parties 
+
+3. Business Case:  Make an impact by collaborating and investing effectively  
+
+**Funding**: ING and ARM have both contributed US$200K for a total of $400K funding.
+
+_**Results to be achieved:**_ 
+
+1. Positive evaluation on the way of working together by UNICEF and ING 
+
+2. Ability to raise graduation investment by startups 
+
+3. Post-investment financial growth financial growth performance of startups 
+
+4. 500K+ young people and mothers impacted positively by the start-ups in the year after investments 
+
+5. Possibility to scale solution / technology to other markets 
+
+## Scope of Program – ING Fintech Cohort
+* _**Geography;**_ focus on a country where UNICEF and ING are active, specifically the Philippines 
+
+* _**Stage;**_ we will support startups seeking seed funding with a grant of up to 00k 
+
+* _**Target Group;**_ we will focus on technology that positively impacts mothers, children and young people up to the age of 24 
+
+* _**Technology;**_ we will seek to invest in frontier tech companies with a technology that can be used to solve financial challenges 
+
+* _**Problem domain;**_ we will support start-ups that address financial and banking challenges across the SDGs
+
+## Stakeholders involved - ING Fintech Cohort 
+1. **IdeaSpace (Accelerator)** is a non-profit organization running founder-focused programs for early-stage tech startup founders solving emerging market issues.  They worked on providing local network and connections to the startup ecosystem, mentorship, and co-working space for the startups.  This accelerator work was contracted out by UNICEF. 
+
+2. **UNICEF Innovation Fund (Fintech Programme Lead)** provided the coordination of various stakeholders on the programme and supported the start-ups through equity-free investments of up to US$100K.  UNICEF's Innovation Fund also provided technical mentorship to the cohort. 
+
+3. **ING (Funding & Mentorship)** Group is a Dutch multinational banking and financial services corporation.  They worked with UNICEF by having their employees involved with the mentorship aspect of the programme.   
+
+4. **ARM (Funding):** Since 2015, UNICEF and Arm have been seeking to unlock the life-saving potential of technology by discovering and inspiring new technology to solve the most complex problem ffacing the world's children, now and in the future. 
+
+5. **UNICEF Philippines (Local Support):** Had local consultant to help with the outreach to ecosystem stakeholders and callout for applications.
+
+## Value Drivers for the Stakeholders – ING Fintech Cohort 
+_**Viable for ING**_ 
+
+* At the end of the pilot programme at least one start-up is sufficiently valuable to ING for a follow-up business partnership or additional investment in the start-up by ING. 
+
+* In-country delivery of at least 5 employees with core knowledge/expertise 
+
+* Globally/Regionally delivery of at least 5 eployees with core knowledge/expertise 
+
+* Via jointly Communications and PR to reach 10 million peope – Brand value for ING in the Philippines, Asia, and/or Global. 
+
+_**Viable for UNICEF**_ 
+
+* At least 1-2 solutions picked up by UNICEF country offices for further piloting / scaling 
+
+* Benefit from ING's insights and expertise in assessing start-ups from a number of perspectives, including from a business, financial, technical and end-user point of view. 
+
+* Brand value to UNCIEF of jointly advertise the programme project 
+
+### Stakeholder Management Learnings - ING Fintech Cohort
+1. Have someone in the Country Office (CO) level (in country) who has experience with UNICEF's Innovation Fund to make the programmatic link.  It would be great to connect with someone in the CO who have T4D (Technology for Development) or Innovation Officers who advise and run this with an accelerator directly. 
+
+2. When searching for partners, ideally it would be great to have pro-open source support, rather than neutrality, I.e., those that are excited about open source solutions (particularly their team members who could be technical open source mentors and developers that could contribute to project code) 
+
+## Mentorship Engagement – ING Fintech Cohort
+* Kicked off through a meet and greet with ING, UNICEF Philippines and IdeaSpace and the startups. 
+
+* Each startup had the same business mentors and technical mentor once a month (usually meeting with the lead developer and founder).  Met at least 8 times in the 12 month programme. 
+
+* Engagement style: 
+   * Mentors could engage from low touch expert pool (I.e., Delivering on  Data session) and high touch (I.e., ING Innovation Lab members wanted to be hands on and involved in all meetings). 
+   * Followed a standard goal oriented series of steps with a rigorous structure for the mentors to keep the startups on track. 
+
+* IdeaSpace: Hosted workshops on product design and other resources from their curriculum, with a follow individual appointments with these mentors. 
+
+* ING: helped the startups navigate the regulatory environment in Fintech.
+
+## Sourcing & Startup Selection Criteria - ING Fintech Cohort
+### General Eligibility Criteria:
+* You must be registered as a private company in a [UNICEF programme country](https://drive.google.com/file/d/1HegkPjzMVX8u7ZyIoODPOZ2JW6xbecBv/view). 
+
+* You should have a focus on the Philippines; companies with products who intend to enter the Philippines market may be considered. 
+
+* You are working on open source technology solutions or willing to be open-source under the following licenses or their equivalent: (i) for software, a GNU General Public license, MIT or BSD; (ii) for hardware, a CERN, MIT or TAPR open license and; (iii) for design or content, a CC-BY license. 
+
+* You have an existing prototype of the solution with promising results from initial pilots. 
+
+* Your solution has the potential to positively impact the lives of families, children or young people.
+
+_**Areas of startup focus:**_
+* **Financial Services:** Can we increase access to banking and other financial services by making it easier and simpler to access appropriate products and services, particularly for youth and marginalised communities? 
+
+* **Credit:** Are there applications of technology that could responsibly increase access for young entrepreneurs or parents to  loans for education and skills development? 
+
+* **Insurance:** Can frontier technology allow access to insurance, particularly in disaster-prone areas? 
+
+* **Transparency:** Can we use blockchain or smart contracts to improve on existing financial mechanisms?  Can we use financial data to help solve humanitarian or social challenges? 
+
+* **Financial education:** Can we use new technologies that employ games, or “nudges” and incentives to promote positive financial decision making, and improve financial skills?  Can virtual or augmented reality (VR/AR) be used in the design of innovative learning experiences (financial education, math, etc.), to reach more marginalized groups, including children and youth with disabilities? 
+
+### _Sourcing & Startup Selection Criteria Learnings:_
+* Had 40 applications, which is above average understanding that there is a double niche to find startups working on Fintech and willing to go open source. 
+
+* Most of the lead developers on the startup teams were convinced, but harder to convince the teams, and outside developers. 
+
+* Most challenging was to shift the culture within the entire leadership of startups to go open source, many were mainly interested because of the funding. 
+
+* Do a landscape survey of open source businesses, to scan for open source developer communities, and source the startups from there.
+
+# Structure & Timeline – ING Fintech Cohort
+* **Duration:** 12 months program 
+
+* **Design & Launch:** 2 months (Jan-Feb) 
+
+* **Promote, Launch, Event:**  1 month (Mar-Apr) 
+
+* **Application Review & Contracting:** 2 months (Early May) 
+
+* **Program kicks off and mentorship support begins:** 1 year (May 2020 – May 2021) with interim report halfway through 
+
+_**Structure & Timeline Learning**_ : Main challenge is that startups are struggling with their workplan to get their open source requirements with other competing business priorities.
+
+# Pedagogy & Curriculum – ING Fintech Cohort
+See the visual timeline [here](https://images.squarespace-cdn.com/content/v1/5ddd84c057d16404732314b3/1600197416822-CFBMNFA781OCRDBXIZ9L/1.png?format=2500w).
+
+### Development Phase 1 (Months 1-6)
+* Onboarding: Needs Assessment with Entrepreneurs
+* Curriculum Focus & Support: Prototyping, Development, User Testing, Iteration, Business Model Development, Open Source Licensing Support 
+
+**Review & Evaluation of Progress (Month 6)**
+
+### Development Phase 2 (Months 7-12)
+* Follow-on Funding Discussion: Development, User Testing, Iteration, Deployment, User & Customer Acquisition, Open Source Community Engagement
+
+### Graduation
+* Review & evaluation of progress 
+
+* Demo Day 
+
+* Follow-on Support 
+
+## Sample Curriculum Topic: 9 Principles of Digital Development
+1. **Design with the User:** User-centered design starts with getting to know the people you are designing for through conversation, observation, and co-creation. 
+
+2. **Understand the Existing Ecosystem:** Well-designed initiatives and digital tools consider the particular structures and needs that exist in each country, region, and community. 
+
+3. **Design for Scale:** Achieving scale requires adoption beyond an initiative’s pilot population and often necessitates securing funding or partners that take the initiative to new communities or regions. 
+
+4. **Build for Sustainability:** Building sustainable programs, platforms, and digital tools is essential to maintain user and stakeholder support, as well as to maximize long-term impact. 
+
+5. **Be Data Driven:** When an initiative is data driven, quality information is available to the right people when they need it, and they are using those data to take action. 
+
+6. **Use Open Standards, Open Data, Open Source, and Open Innovation:** An open approach to digital development can help to increase collaboration in the digital development community and avoid duplicating work that has already been done. 
+
+7. **Reuse and Improve:** Reusing and improving is about taking the work of the global development community further than any organization or program can do alone. 
+
+8. **Address Privacy & Security:** Addressing privacy and security in digital development involves careful consideration of which data are collected and how data are acquired, used, stored, and shared. 
+
+9. **Be Collaborative:** Being collaborative mean sharing information, insights, strategies, and resources across projects, organizations, and sectors, leading to increased efficiency and impact.
+
+### Pedagogy & Curriculum Learnings: 
+
+* In Q4, startup are still working on their Q3 milestones, particularly on the open source aspect. Many of the startups came in with a low understanding of open source, this was the largest part of learning for the incoming cohort. 
+
+* Many of the startups came in with a low understanding of open source, this was the largest part of learning for the incoming cohort.
+
+## DPG Support – ING Fintech Cohort
+* **DPG support:**  At the beginning of the cohort, the organizing team did not have details yet in mind about supporting startups to DPG status, it was more about going open source first, and did a DPG introduction presentation in Q3 of the program. 
+
+* **DPG Support Learnings:** 
+   * Startups need to see the motivation on getting to DPG status and hear about it from other founders - they heard from Thinking Machines startup in the Philippines, which was inspirational and can empathize with their startup journey and attaining DPG status. 
+   * Only 3 will apply to the DPG nominations. 
+
+## Follow up support – ING Fintech Cohort 
+As this programme became a pilot, it is difficult to find support.  The programme team is looking for CO to potentially support the companies and direct them to apply to the Innovation Fund.  There is also potential to connect the startups to ING's Singapore Innovation Lab for mentorship or network support. 
