@@ -110,12 +110,12 @@ If the project actually belongs to the organization, I.e, verify by looking at t
 
    * _**Tip:**_ For privacy templates, reach out to their lawyer who understands to be compliant with the privacy laws in the applicable countries.
 
-### Open Standard
+### 8. Open Standard
 * There is a list of open standards, as long as they tick a few parts, it of the open standard it is OK. 
  Please provide a link to validate this.  github.com/unicef/publicgoods-candidates/blob/main/docs/help-center/best-practices.md
    * _**Tip:**_ If they used a certain standard, there is documentation on a specific API to show they comply to the open standard.
 
-### Does the Project do no harm? (Does not take too long to prepare)
+### 9. Does the Project do no harm? (Does not take too long to prepare)
 * **Takes steps to anticipate, prevent and do no harm?** Looking it in the light of privacy (what steps have they taken to secure data and security) 
    * _**Tip:**_ Access control rights of data – , I.e., data security, or the data is accessed only by those over the age of 18.  And the system is only used by the employees of the organization (and there are recruitment 
    * _**Tip:**_ They have a disclaimer to the individuals they have protocol in place for security of their data. 
@@ -128,13 +128,10 @@ If the project actually belongs to the organization, I.e, verify by looking at t
    * Is there any inappropriate & illegal content?
    * _**Tip:**_ Provide a mechanism or something to detect inappropriate content, and what steps do you take to get rid of this content? 
 
-Protection from Harassment 
-
-What mechanisms are in place to protect underage users? 
-
-Tip: Any users below 18, how do you protect these users?  Or if they are anonymous/geographic location of underage users are not revealed. 
-
-Tip:  If users are attacked/abused/harassment, you can put a code of conduct or community/contributing conduct and guidelines, if any abusive behaviour is detected, and these messages can be deleted by administrator 
+* **Protection from Harassment** 
+   * What mechanisms are in place to protect underage users? 
+   * _**Tip:**_ Any users below 18, how do you protect these users?  Or if they are anonymous/geographic location of underage users are not revealed. 
+   * _**Tip:**_  If users are attacked/abused/harassment, y**_ou can put a code of conduct or community/contributing conduct and guidelines_**, if any abusive behaviour is detected, and these messages can be deleted by administrator 
 
 ## Examples of DPG Nominations Application
 1. [DHIS-2](https://digitalpublicgoods.net/registry/dhis2.html) - DHIS2 is a free, open-source, fully customizable platform for collecting, analyzing, visualizing, and sharing aggregate and individual-data for district-level, national, regional, and international system and program management in health, education, and other domains.
