@@ -131,7 +131,7 @@ If the project actually belongs to the organization, I.e, verify by looking at t
 * **Protection from Harassment** 
    * What mechanisms are in place to protect underage users? 
    * _**Tip:**_ Any users below 18, how do you protect these users?  Or if they are anonymous/geographic location of underage users are not revealed. 
-   * _**Tip:**_  If users are attacked/abused/harassment, y**_ou can put a code of conduct or community/contributing conduct and guidelines_**, if any abusive behaviour is detected, and these messages can be deleted by administrator 
+   * _**Tip:**_  If users are attacked/abused/harassment, **you can put a code of conduct or community/contributing conduct and guidelines**, if any abusive behaviour is detected, and these messages can be deleted by administrator 
 
 ## Examples of DPG Nominations Application
 1. [DHIS-2](https://digitalpublicgoods.net/registry/dhis2.html) - DHIS2 is a free, open-source, fully customizable platform for collecting, analyzing, visualizing, and sharing aggregate and individual-data for district-level, national, regional, and international system and program management in health, education, and other domains.
